@@ -2,6 +2,14 @@
 By: Juliet Dimongso
 Role: Requirement Gathering
 
+## Findings
+1. Students don't know which courses they failed until late
+2. Students register for wrong courses, even courses they passed
+3. Resit registration is manual and slow
+4. Students miss the deadline because there is no reminder
+5. Admin cannot easily see who registered
+6. After payment, students get no receipt
+
 ## Problem
 Students struggle to register for resit. They register wrong courses and miss deadlines.
 
